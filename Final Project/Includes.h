@@ -1,0 +1,24 @@
+#pragma once
+#include "gui.h"
+#include "imgui/imgui.h"
+#include "imgui/imgui_impl_dx9.h"
+#include "imgui/imgui_impl_win32.h"
+#include "imgui/imgui_internal.h"
+#include "Exprtk.hpp"
+#include <thread>
+#include <fstream>
+#include <filesystem>
+#include <windows.h>
+#include <string>
+#include <iostream>
+#include <stdio.h>
+#include <sys/stat.h>
+#include <shobjidl.h>
+#include <winrt/base.h>
+#include <shlobj.h>
+#include <cstdio>
+#include <tlhelp32.h>
+#include <tchar.h>
+#include <vector>
+#include <SFML/Graphics.hpp>
+

@@ -1,0 +1,9 @@
+Vector Field Analysis Summary
+Field Equations:
+P(x, y) = x
+Q(x, y) = x
+Grid Size: 
+X: 10
+Y: 10
+Conservative: No
+Curl: (1, 0, 0)
